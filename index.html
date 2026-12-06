@@ -1,1 +1,279 @@
 
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Australian law, politics and public policy, in brief.">
+<title>BALP | Brief Australian Law & Politics</title>
+
+<style>
+:root {
+    --green: #142e26;
+    --cream: #f8f5f1;
+    --muted: #64736b;
+    --border: #d8ddd6;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--cream);
+    color: var(--green);
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+header {
+    text-align: center;
+}
+
+.logo {
+    width: 100%;
+    max-width: 650px;
+    height: 180px;
+    object-fit: cover;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 24px;
+    padding: 16px;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+nav a {
+    color: var(--green);
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 30px 24px;
+}
+
+.hero {
+    padding: 35px 0;
+}
+
+h1, h2, h3 {
+    font-family: Georgia, serif;
+    font-weight: normal;
+}
+
+h1 {
+    font-size: clamp(38px, 7vw, 64px);
+    line-height: 1.15;
+    margin: 0 0 16px;
+}
+
+.hero p {
+    color: var(--muted);
+    font-size: 18px;
+}
+
+.eyebrow {
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    margin: 25px 0;
+}
+
+.card {
+    padding: 25px;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+}
+
+.card h2 {
+    margin: 8px 0;
+    font-size: 27px;
+}
+
+.card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.card a {
+    color: var(--green);
+    font-size: 13px;
+}
+
+section {
+    scroll-margin-top: 20px;
+}
+
+.latest, .about {
+    padding: 30px 0;
+    border-top: 1px solid var(--border);
+}
+
+footer {
+    border-top: 1px solid var(--border);
+    text-align: center;
+    padding: 30px 20px;
+    font-size: 12px;
+    color: var(--muted);
+}
+
+@media (max-width: 600px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        gap: 16px;
+    }
+
+    .logo {
+        height: 140px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="logo.webp"
+         alt="BALP — Brief Australian Law and Politics"
+         class="logo">
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#law">Law</a>
+        <a href="#politics">Politics</a>
+        <a href="#parliament">Parliament</a>
+        <a href="#representatives">Your MP</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<main>
+
+    <section class="hero">
+        <div class="eyebrow">
+            Independent · Non-partisan · Concise
+        </div>
+
+        <h1>Australia, in brief.</h1>
+
+        <p>
+            Australian law, politics and public policy.
+            Simply explained.
+        </p>
+    </section>
+
+    <div class="grid">
+
+        <section class="card" id="law">
+            <div class="eyebrow">01 — Law</div>
+            <h2>Law & Regulation</h2>
+            <p>
+                Understand legislative changes,
+                regulatory developments and their implications.
+            </p>
+            <a href="https://www.legislation.gov.au/">
+                Explore official legislation →
+            </a>
+        </section>
+
+        <section class="card" id="politics">
+            <div class="eyebrow">02 — Politics</div>
+            <h2>Politics & Policy</h2>
+            <p>
+                Government announcements, public policy
+                and the decisions shaping Australia.
+            </p>
+            <a href="https://www.australia.gov.au/">
+                Explore government information →
+            </a>
+        </section>
+
+        <section class="card" id="parliament">
+            <div class="eyebrow">03 — Parliament</div>
+            <h2>Inside Parliament</h2>
+            <p>
+                Follow parliamentary debates, bills,
+                amendments and voting records.
+            </p>
+            <a href="https://www.aph.gov.au/">
+                Explore Parliament →
+            </a>
+        </section>
+
+        <section class="card" id="representatives">
+            <div class="eyebrow">04 — Representatives</div>
+            <h2>Know Your MP</h2>
+            <p>
+                Discover your elected representatives
+                and explore their parliamentary activity.
+            </p>
+            <a href="https://theyvoteforyou.org.au/">
+                Explore voting records →
+            </a>
+        </section>
+
+    </div>
+
+    <section class="latest">
+        <div class="eyebrow">The latest</div>
+        <h2>The BALP Brief.</h2>
+        <p>
+            Our first briefings are currently in development.
+        </p>
+    </section>
+
+    <section class="about" id="about">
+        <div class="eyebrow">Our purpose</div>
+        <h2>Be informed. Not overwhelmed.</h2>
+
+        <p>
+            BALP is an independent civic and regulatory
+            technology initiative dedicated to making
+            Australian law, politics and public policy
+            more accessible.
+        </p>
+
+        <p>
+            We aim to use public data and AI-assisted
+            research to deliver concise, source-backed
+            information that supports informed civic
+            participation.
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 BALP — Brief Australian Law & Politics</p>
+    <p>Independent. Non-partisan. Concise.</p>
+    <p>
+        An independent initiative not affiliated with
+        any government or political party.
+        General information only, not legal advice.
+    </p>
+</footer>
+
+</body>
+</html>
